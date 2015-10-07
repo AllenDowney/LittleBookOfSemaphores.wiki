@@ -34,7 +34,7 @@ The GitHub homepage for my repository provides several ways to work with the cod
 
 1. You can create a copy of my repository on GitHub by pressing the Fork button. If you don’t already have a GitHub account, you’ll need to create one. After forking, you’ll have your own repository on GitHub that you can use to keep track of code you write while working on this book. Then you can clone the repo, which means that you copy the files to your computer.
 2. Or you could clone my repository. You don’t need a GitHub account to do this, but you won’t be able to write your changes back to GitHub.
-3. If you don’t want to use Git at all, you can download the files in a Zip file using the button in the lower-right corner of the GitHub page.
+3. If you don’t want to use Git at all, you can [download the files in this Zip file](https://github.com/AllenDowney/LittleBookOfSemaphores/archive/master.zip).
 
 ### Usage
 
